@@ -5,7 +5,7 @@ description: Reads call transcripts, reviews and messages and pulls out the kind
 
 # Testimonial Finder
 
-A Claude skill by [xolovetee](https://xolovetee.com).
+A Claude skill by [xolovetee](https://xolovetee.com/?utm_source=github&utm_medium=readme&utm_campaign=testimonial-finder).
 
 Customers say their best lines on a call, not in a review form. This finds those lines, and can draft the message asking to share them.
 

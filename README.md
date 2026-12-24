@@ -54,10 +54,10 @@ It's for service providers who have call recordings, or emails and messages from
 
 Bring your sales page to Friday Strategy Sips and ask me. It's my free live business consulting call, every Friday at 6:30 pm ET.
 
-**[Save my seat](https://xolovetee.com/friday-sips/)**
+**[Save my seat](https://xolovetee.com/friday-sips/?utm_source=github&utm_medium=readme&utm_campaign=testimonial-finder)**
 
 ## License
 
 Free to use, change and share with my name on it. It's not for resale, and the full terms are in the [license](LICENSE).
 
-Built by [Tee](https://xolovetee.com/about/), AI + Business Growth Consultant. You can also hire the AI employees I train in [The AI Office](https://xolovetee.com/hire-ai-employees/).
+Built by [Tee](https://xolovetee.com/about/?utm_source=github&utm_medium=readme&utm_campaign=testimonial-finder), AI + Business Growth Consultant. You can also hire the AI employees I train in [The AI Office](https://xolovetee.com/hire-ai-employees/?utm_source=github&utm_medium=readme&utm_campaign=testimonial-finder).
